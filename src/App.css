@@ -1,37 +1,45 @@
 
-/* ===== MAIN APP ===== */
+/* GENERAL */
 
 .app {
   width: 100%;
   overflow: hidden;
 }
 
-/* ===== NAVBAR ===== */
+section {
+  padding: 80px 8%;
+}
+
+h2 {
+  color: #333;
+  font-size: 36px;
+}
+
+p {
+  line-height: 1.8;
+}
+
+/* NAVBAR */
 
 .navbar {
-  width: 100%;
   padding: 22px 8%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  background: #ffffff;
+  justify-content: space-between;
+  background: white;
 }
 
 .logo {
-  font-size: 25px;
-  font-weight: 700;
   color: #d85b83;
+  font-size: 25px;
 }
 
 .nav-links {
   display: flex;
-  align-items: center;
-  gap: 35px;
+  gap: 30px;
 }
 
 .nav-links li {
-  font-size: 14px;
-  font-weight: 500;
   cursor: pointer;
   transition: 0.3s;
 }
@@ -40,6 +48,8 @@
   color: #d85b83;
 }
 
+/* BUTTONS */
+
 .nav-btn,
 .primary-btn {
   background: #d85b83;
@@ -47,7 +57,7 @@
   border: none;
   padding: 13px 25px;
   border-radius: 30px;
-  font-size: 14px;
+  cursor: pointer;
   font-weight: 600;
   transition: 0.3s;
 }
@@ -58,35 +68,32 @@
   transform: translateY(-3px);
 }
 
-/* ===== HERO SECTION ===== */
+/* HERO */
 
 .hero {
-  min-height: 600px;
-  padding: 65px 8%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 50px;
+  min-height: 600px;
   background: #fff1f5;
 }
 
-.hero-content {
+.hero-content,
+.hero-image {
   flex: 1;
 }
 
 .tagline {
   color: #d85b83;
-  font-size: 13px;
   font-weight: 700;
   letter-spacing: 2px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .hero-content h1 {
   font-size: clamp(38px, 5vw, 60px);
   line-height: 1.2;
-  font-weight: 700;
-  color: #333333;
   margin-bottom: 22px;
 }
 
@@ -96,109 +103,269 @@
 }
 
 .hero-description {
-  max-width: 450px;
-  color: #777777;
-  font-size: 15px;
-  line-height: 1.9;
-  margin-bottom: 30px;
-}
-
-.hero-image {
-  flex: 1;
-  display: flex;
-  justify-content: center;
+  color: #777;
+  margin-bottom: 28px;
 }
 
 .hero-image img {
   width: 100%;
-  max-width: 500px;
   height: 420px;
   object-fit: cover;
   border-radius: 180px 180px 20px 20px;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.10);
 }
 
-/* ===== FEATURED FLOWERS ===== */
+/* FEATURED FLOWERS */
 
 .featured {
-  padding: 85px 8%;
   text-align: center;
-  background: #ffffff;
 }
 
-.featured h2 {
-  font-size: 36px;
-  color: #333333;
+.featured > p {
+  color: #888;
+  margin-top: 10px;
+}
+
+.flower-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 45px;
+}
+
+.flower-card {
+  background: #fff5f7;
+  padding: 18px;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.flower-card:hover {
+  transform: translateY(-8px);
+}
+
+.flower-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.flower-card h3 {
+  margin: 18px 0 8px;
+  color: #333;
+}
+
+.flower-card p {
+  color: #d85b83;
+  font-weight: 700;
+}
+
+/* ABOUT */
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  background: #fff1f5;
+}
+
+.about-image,
+.about-content {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.about-content h2 {
+  margin-bottom: 20px;
+}
+
+.about-content p:not(.tagline) {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* WHY CHOOSE US */
+
+.why-choose-us {
+  text-align: center;
+}
+
+.why-choose-us > p {
+  color: #888;
+  margin-top: 10px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.feature-card {
+  background: #fff5f7;
+  padding: 35px 22px;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.feature-card span {
+  font-size: 40px;
+}
+
+.feature-card h3 {
+  margin: 18px 0 10px;
+}
+
+.feature-card p {
+  color: #777;
+}
+
+/* CONTACT */
+
+.contact {
+  background: #fff1f5;
+  text-align: center;
+}
+
+.contact-content {
+  max-width: 650px;
+  margin: auto;
+}
+
+.contact-content h2 {
   margin-bottom: 15px;
 }
 
-.featured p {
-  color: #888888;
-  font-size: 15px;
+.contact-content > p:not(.tagline) {
+  color: #777;
+  margin-bottom: 30px;
 }
 
-/* ===== RESPONSIVE DESIGN ===== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #f0c8d5;
+  border-radius: 10px;
+  outline: none;
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #d85b83;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #294b3b;
+  color: white;
+  padding: 55px 8% 25px;
+  text-align: center;
+}
+
+.footer h2 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: white;
+}
+
+.footer-links a:hover {
+  color: #f5b6cb;
+}
+
+.copyright {
+  border-top: 1px solid #547363;
+  padding-top: 20px;
+  color: #d7e4dc;
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
 
 @media (max-width: 768px) {
-  .navbar {
-    padding: 20px 5%;
-    flex-wrap: wrap;
-    gap: 18px;
+  section {
+    padding: 60px 6%;
   }
 
-  .logo {
-    font-size: 21px;
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 20px 5%;
   }
 
   .nav-links {
     order: 3;
     width: 100%;
     justify-content: center;
-    gap: 20px;
+    gap: 18px;
   }
 
-  .nav-links li {
-    font-size: 12px;
-  }
-
-  .nav-btn {
-    padding: 10px 18px;
-  }
-
-  .hero {
-    padding: 55px 6%;
+  .hero,
+  .about {
     flex-direction: column;
     text-align: center;
-  }
-
-  .hero-description {
-    margin-left: auto;
-    margin-right: auto;
   }
 
   .hero-image img {
     height: 320px;
   }
 
-  .featured {
-    padding: 65px 6%;
+  .flower-grid,
+  .features-grid {
+    grid-template-columns: 1fr;
   }
 
-  .featured h2 {
-    font-size: 28px;
+  .about-image img {
+    height: 300px;
+  }
+
+  h2 {
+    font-size: 29px;
   }
 }
 
 @media (max-width: 400px) {
   .nav-links {
-    gap: 13px;
+    gap: 12px;
+    font-size: 13px;
   }
 
   .hero-content h1 {
     font-size: 35px;
-  }
-
-  .hero-image img {
-    height: 260px;
   }
 }
