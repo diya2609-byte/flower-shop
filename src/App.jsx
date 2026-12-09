@@ -1,25 +1,12 @@
 
 import './App.css';
+import Navbar from './components/Navbar';
 
 function App() {
   return (
     <div className="app">
 
-      {/* Navbar */}
-      <nav className="navbar">
-        <h2 className="logo">Bloom & Blossom</h2>
-
-        <ul className="nav-links">
-          <li>Home</li>
-          <li>Flowers</li>
-          <li>About</li>
-          <li>Contact</li>
-        </ul>
-
-        <button className="nav-btn">
-          Shop Now
-        </button>
-      </nav>
+      <Navbar />
 
       {/* Hero Section */}
       <section className="hero">
