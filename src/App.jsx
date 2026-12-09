@@ -1,51 +1,38 @@
 
 import './App.css';
-import Navbar from './components/navbar';
+
+import Navbar from './component/navbar';
+import Hero from './component/hero';
+import FeaturedFlowers from './component/featuredflowers';
+import About from './component/about';
+import WhyChooseUs from './component/whychooseus';
+import Contact from './component/contact';
+import Footer from './component/footer';
 
 function App() {
   return (
     <div className="app">
-
       <Navbar />
 
-      {/* Hero Section */}
-      <section className="hero">
+      <div id="home">
+        <Hero />
+      </div>
 
-        <div className="hero-content">
-          <p className="tagline">
-            WELCOME TO BLOOM & BLOSSOM
-          </p>
+      <div id="flowers">
+        <FeaturedFlowers />
+      </div>
 
-          <h1>
-            Flowers That Make
-            <span> Every Moment Special</span>
-          </h1>
+      <div id="about">
+        <About />
+      </div>
 
-          <p className="hero-description">
-            Beautiful flowers for beautiful moments.
-            Make your loved ones smile with our fresh flowers.
-          </p>
+      <WhyChooseUs />
 
-          <button className="primary-btn">
-            Explore Flowers
-          </button>
-        </div>
+      <div id="contact">
+        <Contact />
+      </div>
 
-        <div className="hero-image">
-          <img
-            src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800"
-            alt="Beautiful flower bouquet"
-          />
-        </div>
-
-      </section>
-
-      {/* Featured Flowers */}
-      <section className="featured">
-        <h2>Our Beautiful Flowers</h2>
-        <p>Fresh flowers for every special occasion.</p>
-      </section>
-
+      <Footer />
     </div>
   );
 }
