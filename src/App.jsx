@@ -1,13 +1,15 @@
 
+
 import './App.css';
 
 import Navbar from './component/navbar';
 import Hero from './component/hero';
-import FeaturedFlowers from './component/featuredflowers';
+import FeaturedFlowers from './component/feature-flower';
 import About from './component/about';
 import WhyChooseUs from './component/whychooseus';
 import Contact from './component/contact';
 import Footer from './component/footer';
+
 
 function App() {
   return (
